@@ -464,3 +464,81 @@ are left implicit rather than one in which explicit programmatic statements and 
 recommendations are made. The readers are then left to extract (if they care to) the 
 
 implications of the research and ideas presented for questions of policy and action. 
+
+31. The two men are well__with each other since they once studied in the same university. 
+[A] recognized  [B] acquainted  [C] acknowledged   [D] identified 
+recognized:
+英 ['rekəɡnaɪzd]美 ['rekəɡnaɪzd]
+adj. 公认的，经过验证的       
+v. 认出( recognize的过去式和过去分词 );承认[认清]（某事物）;赏识;承认…有效[属实] 
+
+acquainted:
+英 [əˈkweɪntɪd]      美 [əˈkwentɪd]      
+adj. 了解;熟悉;知晓（某事）;交游甚广的 
+v. 使熟悉( acquaint的过去式和过去分词 );使了解;通知;告知 
+
+acknowledged:
+英 [ək'nɒlɪdʒd]      美 [ək'nɒlɪdʒd]      
+adj. 公认的 
+v. 承认( acknowledge的过去式和过去分词 );鸣谢;对…打招呼;告知已收到 
+
+identified:
+英 [aɪ'dentɪfaɪd]      美 [aɪ'dentɪfaɪd]      
+v. 确认;辨认;认出( identify的过去式和过去分词 );支持 
+
+32. When hysteria about AIDS first infected the media in early 1980s, those identified as  were all at the margins of society. 
+[A] feasible [B] accessible [C] vulnerable [D] attainable 
+
+feasible:
+英 [ˈfi:zəbl]      美 [ˈfizəbəl]      
+adj. 可行的;可用的;可实行的;可能的 
+
+accessible:
+英 [əkˈsesəbl]      美 [ækˈsɛsəbəl]      
+adj. 易接近的;可理解的;易相处的;易感的 
+
+vulnerable:
+英 [ˈvʌlnərəbl]      美 [ˈvʌlnərəbəl]      
+adj. （地方）易受攻击的;易受伤的;易受批评的;[桥牌]已成局的 
+
+attainable:
+英 [əˈteɪnəbl]      美 [əˈteɪnəbl]      
+adj. 可到达的，可得到的 
+
+
+33. You'd better__from talking too much, for the more you talk, the more mistakes you may commit. 
+[A] refrain [B] resort [C] reframe [D] resist 
+34. How can you be so__to the sufferings of people in poverty in the world? 
+[A] unpopular [B] indifferent [C] neutral [D] vigorous 
+35. He was so absorbed in his work that he was__to things going on around him. 
+[A] oblivious   [B] digestible        [C] dormant [D] introvert 
+36. Because all the parts of this machine are__, it is convenient to replace them. 
+[A] normalized    [B] mechanized      [C] modernized     [D] standardized 
+37. This Canon camera can be__to take pictures in cloudy or night conditions. 
+[A] adapted [B] adjusted [C] adopted [D] addressed 
+38. A teacher is one who preaches the way of life,__knowledge and help the students out of their difficulties. 
+[A] inherit [B] intervene [C] interpret [D] impart 
+39. Many poets and artists have drawn their__from Nature as well as the real life experiences of ordinary people. 
+[A] affectation       [B] inspiration [C] intervention    [D] convention 
+40. We cannot guarantee the__take-off of the flight, since we are having such a foggy day. 
+[A] puncture [B] pinpoint [C] punctual [D] pernicious 
+41. What is in store in the future is unknown, but we can__that it gives us many hopes. 
+[A] affirm         [B] confide      [C] confer     [D] overrun 
+42. In China, all parents have to send their children to school beginning from age 7, according to the Law of__Education. 
+[A] Compelling [B] Forced [C] Obliged [D] Compulsory 
+43. Although it was his first experience as chairman, he__over the meeting with great skill. 
+[A] presided      [B] administered      [C] mastered        [D] executed 
+44. The Chinese men's football team will be doing their best next week to__themselves for last year's defeat. 
+[A] revive     [B] revenge [C] retort [D] remedy 
+45. Whatever games you take part in,  you have to__to the established rules of the game. 
+[A]confine       [B] confirm       [C] confront                  [D] conform 
+46. Reading__the mind only with materials of knowledge; it is thinking that makes what we read ours. 
+[A] maximizes  [B] prolongs [C] furnishes [D] rectifies 
+47. Although Asian countries are generally more__social custom than Western countries, there have been notable examples of women leaders in both China and India.
+[A] conservative     [B] confidential   [C] comprehensive   [D] connotative 
+48. People throughout the world are doing anything they can to__the serious problem of environmental pollution. 
+[A] put up with [B] submit on [C] comply with [D] cope with 
+49. The job-seeker asks the general manager if there is any__position in his company. 
+[A] empty [B] bare    [C] vacant. [D] hollow 
+50. The hurricane brought a huge damage to the coastal village: fishing boats were__and many houses collapsed. 
+[A] wrecked       [B] spoiled       [C] decayed              [D] fired 
